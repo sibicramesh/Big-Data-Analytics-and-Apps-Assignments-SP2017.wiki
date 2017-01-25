@@ -6,7 +6,7 @@ Answer: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-S
 
 2) GitHub Repository
 
-Answer:Created a repository called **Big-Data-Analytics-and-Apps-Assignments-SP2017**. Clone the repo locally and created two folders Source and Documentation.
+Answer:Created a repository called **Big-Data-Analytics-and-Apps-Assignments-SP2017**. Cloned the repo locally and created two folders Source and Documentation.
 
 3) ZenHub Tools
 
