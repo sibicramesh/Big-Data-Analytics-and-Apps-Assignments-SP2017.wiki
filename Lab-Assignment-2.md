@@ -1,6 +1,6 @@
 # Lab Assignment #2
 
-Created a Spark program with an interesting use case which does a series of computation using MapReduce paradigm.
+Created a Spark program with an interesting use case which performs a series of computation using MapReduce paradigm.
 
 ### MapReduce Process
 
