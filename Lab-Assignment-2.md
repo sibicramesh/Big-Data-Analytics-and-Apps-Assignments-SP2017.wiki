@@ -22,3 +22,10 @@ The objective of the use case is to combine **two values in a single key** and p
 
 ### Input Data
 
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_2/Documentation/Input.png)
+
+### Output Data
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_2/Documentation/Output_1.png)
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_2/Documentation/Output_2.png)
