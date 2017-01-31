@@ -20,6 +20,8 @@ Used 2 Spark Actions
 
 The objective of the use case is to combine **two values in a single key** and perform computations on both the keys and multiple values associated with them. Basically, the map is used to associate each key with their values and the flatMap is used to flatten the text. join is used to associate values with the existing value in the key-value pair.sortByKey is used to sort the keys in Ascending order.
 
+Note: To use Spark transformations and actions, include Spark library and manage dependencies in build.sbt file inside the project folder. IntelliJ IDEA is best suited for adding library files and managing dependencies. Also scala 2.12 does not support spark 1.6
+
 ### Input Data
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_2/Documentation/Input.png)
