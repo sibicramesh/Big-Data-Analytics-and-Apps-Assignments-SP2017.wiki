@@ -22,6 +22,10 @@ The objective of the use case is to combine **two values in a single key** and p
 
 **Note:** To use Spark transformations and actions, include Spark library and manage dependencies in build.sbt file inside the project folder. IntelliJ IDEA is best suited for adding library files and managing dependencies. Also scala 2.12 does not support spark 1.6
 
+### Code
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_2/Documentation/Code.png)
+
 ### Input Data
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_2/Documentation/Input.png)
