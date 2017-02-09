@@ -8,14 +8,26 @@ A group of primatologists wants to study the details of the daily  movement, act
 ## Answer:
 ### Linear
 
+**Screenshots:**
+
+Input
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Linear_input.png)
+
+Output
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Linear_Output.png)
+
 ### kMeans
 For kMeans I have taken two axis (X and Y axis)
 X-axis: Location of Chimpanzees
 Y-axis: Activities (feeding,fighting, grooming, sleeping etc)
+
 **Screenshots:**
-Sample Code
+
 Input
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/kMeans_Input.png)
 Output
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/kMeans_output.png)
+
 ## Question:
 Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API. 
 
