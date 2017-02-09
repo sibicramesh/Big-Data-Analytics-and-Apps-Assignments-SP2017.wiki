@@ -22,20 +22,22 @@ Build a simple application to give the summary of a video by using Clarifai API.
 ## Answer:
 
 **Step-1:** Detecting Frames from the video and Finding MainFrames
+
 Sample Code
-https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Sample_KeyFrame.png
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Sample_KeyFrame.png)
 
 Execution
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Frame_Detection.png)
 
-Video: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Source/Lab-3-Video-Annotation/input/Video.mp4
-
 Frames and MainFrames
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Output_folder.png)
+
+Video: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Source/Lab-3-Video-Annotation/input/Video.mp4
 
 **Note:** Please click View Raw to play the video in the browser
 
 **Step-2:** Annotating each of the MainFrames
+
 Sample Code
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Sample_ImageAnnot.png)
 
@@ -43,6 +45,7 @@ Output
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Image_Annot.png)
 
 **Step-3:** Creating Summary of the Video
+
 Parsing the Image Annotation Content into a 2-Dimensional Array
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/2D_Array_Populating.png)
 
