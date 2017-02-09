@@ -11,6 +11,16 @@ A group of primatologists wants to study the details of the daily  movement, act
 
 ### Linear
 
+For Linear Regression model, I took all the 6 chimpanzees and recorded their activities like feeding, sleeping, grooming, fighting etc. in periodic(daily) succession. Based on the reading I chose the Input data set to represent the values to the 2 decimal places for better readability.
+
+After the compilation and execution of the program, I got
+
+training Mean Squared Error = 0.685036161263114
+
+test Mean Squared Error = 0.25765408263051437
+
+From the above two results, it is shown that the values are accurate with the real data as there is minimal value difference between the training(95%) and test data(5%)
+
 **Screenshots:**
 
 Input
@@ -27,6 +37,10 @@ For kMeans I have taken two axis (X and Y axis)
 X-axis: Location of Chimpanzees
 
 Y-axis: Activities (feeding,fighting, grooming, sleeping etc)
+
+After plotting the graph (imaginary), we can start clustering the data points. Since I gave 3 clusters. The values are grouped equally in each of the three clusters. Finally, the
+
+Within Set Sum of Squared Errors = 0.8199500000000315
 
 **Screenshots:**
 
