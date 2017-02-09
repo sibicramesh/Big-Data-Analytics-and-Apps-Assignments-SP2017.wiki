@@ -19,7 +19,7 @@ training Mean Squared Error = 0.685036161263114
 
 test Mean Squared Error = 0.25765408263051437
 
-From the above two results, it is shown that the values are accurate with the real data as there is minimal value difference between the training(95%) and test data(5%)
+From the above two results, it is shown that the values are accurate with the real-world data as there is minimal value difference between the training(95%) and test data(5%)
 
 **Screenshots:**
 
