@@ -11,7 +11,7 @@ A group of primatologists wants to study the details of the daily  movement, act
 
 ### Linear
 
-For Linear Regression model, I took all the 6 chimpanzees and recorded their activities like feeding, sleeping, grooming, fighting etc. in periodic(daily) succession. Based on the reading I chose the Input data set to represent the values to the 2 decimal places for better readability.
+For Linear Regression model, I took all the chimpanzees and recorded their activities like feeding, sleeping, grooming, fighting etc. in periodic(daily) succession. Based on the reading I chose the Input data set to represent the values to the 2 decimal places for better readability.
 
 After the compilation and execution of the program, I got
 
