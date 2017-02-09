@@ -9,7 +9,7 @@ A group of primatologists wants to study the details of the daily  movement, act
 
 ## Answer:
 
-### Linear
+### Linear Regression
 
 For Linear Regression model, I took all the chimpanzees and recorded their activities like feeding, sleeping, grooming, fighting etc. in periodic(daily) succession. Based on the reading, I have chosen the Input data set to represent the values to the 2 decimal places for better readability.
 
@@ -30,7 +30,7 @@ Input
 Output
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Linear_Output.png)
 
-### kMeans
+### kMeans Clustering
 
 For kMeans I have taken two axis (X and Y axis)
 
