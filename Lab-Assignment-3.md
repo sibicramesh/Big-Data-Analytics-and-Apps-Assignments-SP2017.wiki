@@ -42,6 +42,8 @@ After plotting the graph (imaginary), we can start clustering the data points. S
 
 Within Set Sum of Squared Errors = 0.8199500000000315
 
+is minimal which suggests that the values are accurate
+
 **Screenshots:**
 
 Input
