@@ -84,7 +84,7 @@ Output
 
 **Step-3:** Creating Summary of the Video
 
-Extracted the top 5 objects in each MainFrame based on the values associated with them. Stored these objects in a 2-Dimensional Array for further processing. Created a summary based on the annotation, MainFrame and the Video.
+Extracted top 5 objects in each MainFrame based on the values associated with them. Stored these objects in a 2-Dimensional Array for further processing. Created a summary based on the values in the array (annotations), MainFrame and the Video.
 
 Parsing the Image Annotation Content into a 2-Dimensional Array
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/2D_Array_Populating.png)
