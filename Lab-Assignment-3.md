@@ -74,7 +74,7 @@ Execution
 Frames and MainFrames
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Output_folder.png)
 
-**Step-2:** Annotating for each Key Frame image
+**Step-2:** Annotation for each Key Frame image
 
 Sample Code
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Sample_ImageAnnot.png)
