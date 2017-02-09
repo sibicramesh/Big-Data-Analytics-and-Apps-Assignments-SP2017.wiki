@@ -32,7 +32,7 @@ Output
 
 ### kMeans Clustering
 
-For kMeans I have taken two axis (X and Y axis)
+For kMeans clustering, I have taken two axis (X and Y axis)
 
 X-axis: Location of Chimpanzees
 
