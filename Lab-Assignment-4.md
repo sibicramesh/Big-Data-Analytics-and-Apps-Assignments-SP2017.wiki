@@ -54,7 +54,7 @@ Testing Predicted Image:
 
 ### Step 3
 
-Classified image beasd on BOW. Obtained accuracy after classifying is **76%**. The confusion matrix represents the prediction of the image.
+Classified image beasd on BOW. Obtained accuracy after classifying was **76%**. The confusion matrix represents the prediction of the image.
 
 Final Confusion Matrix and Accuracy:
 
