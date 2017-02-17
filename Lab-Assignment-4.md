@@ -52,7 +52,7 @@ Testing Predicted Image:
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_4/Documentation/testing.png)
 
-### Step 3
+### Step 4
 
 Classified image beasd on BOW. Obtained accuracy after classifying was **76%**. The confusion matrix represents the prediction of the image.
 
