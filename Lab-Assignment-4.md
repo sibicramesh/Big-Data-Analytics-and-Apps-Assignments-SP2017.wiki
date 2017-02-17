@@ -48,7 +48,7 @@ Confusion Matrix Output:
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_4/Documentation/confusion_matrix.png)
 
-Testing Predicted Image:
+Predicting Test Image:
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_4/Documentation/testing.png)
 
