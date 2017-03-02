@@ -8,7 +8,7 @@ Write a spark program for the following Machine Learning Task. Create   your   o
 
 Input Data: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Source/SparkProgramming/FeatureExtraction/data/Video1.mkv
 
-Used **SIFT** to get detailed accuracy of the objects in the video. Used **fuzzy** classification to classify the images. The red line indicates that the given image is present in the video.
+The dataset is a video about wild animals. Used **SIFT** to get detailed accuracy of the objects in the video. Used **fuzzy** classification to classify the images. The red line indicates that the given image is present in the video.
 
 **Object Detection:**
 
@@ -16,7 +16,9 @@ Used **SIFT** to get detailed accuracy of the objects in the video. Used **fuzzy
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/object_detect_2.png)
 
-**Decison Tree (accuracy and confusion matrix):**
+Obtained accuracy along with final confusion matrix using both Random Forest and Decision Tree model.
+
+**Decision Tree (accuracy and confusion matrix):**
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/decision_tree.png)
 
@@ -34,7 +36,7 @@ Write an Android application  1)Image classification (fuzzy) and object detectio
 
 ## Answer:
 
-1) Created a simple application to display the accuracy using both Random Forest and Decision Tree. Used SimpleHttpServer to host a local server and show the accuracy in the application.
+1) Created a simple application to display the accuracy from both Random Forest and Decision Tree. Used SimpleHttpServer to host a local server and show the accuracy in the application.
 
 **Application Home Page:**
 
@@ -44,7 +46,7 @@ Write an Android application  1)Image classification (fuzzy) and object detectio
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/Screenshot_2017-03-01-23-49-59.jpg)
 
-2) Used the mainframes from tutorial 3 Video Annotation in Android Application
+2) Created a simple application to annotate images. Used the **mainframes** from tutorial 3 Video Annotation in Android Application.
 
 **Application:**
 
@@ -53,3 +55,5 @@ Write an Android application  1)Image classification (fuzzy) and object detectio
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/img_2.png)
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/img_3.png)
+
+Source: https://github.com/Clarifai/clarifai-android-starter
