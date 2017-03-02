@@ -1,1 +1,55 @@
 # Lab Assignment #6 - Report
+
+## Question:
+
+Write a spark program for the following Machine Learning Task. Create   your   own   dataset   for   Image   Classification/Object   Detection   Problem.   Handle   fuzzy classification/object  detection  task  using  at  least  two  classification  algorithms  (e.g.,  Decision  Tree, Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained. 
+
+## Answer:
+
+Input Data: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Source/SparkProgramming/FeatureExtraction/data/Video1.mkv
+
+Used SIFT to get detailed accuracy of the objects in the video. Used fuzzy classification to classify the images. The red line indicates that the given image is present in the video.
+
+Object Detection:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/object_detect_1.png)
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/object_detect_2.png)
+
+Decison Tree (accuracy and confusion matrix):
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/decision_tree.png)
+
+Random Forest (accuracy and confusion matrix):
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/random_forest.png)
+
+Sample Code:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/SparkProgramming/sample_code.png)
+
+## Question:
+
+Write an Android application  1)Image classification (fuzzy) and object detection through the Spark API   2)Image classification/object detection using Clarifei API https://www.clarifai.com/api Refer to Tutorial 6 for fuzzy image classification/object detection Refer to Tutorial 5 Spark API tutorial. Refer to Tutorial 3 Clarifei API tutorial. 
+
+## Answer:
+
+1) Created a simple application to display the accuracy using both Random Forest and Decision Tree. Used SimpleHttpServer to host a local server and show the accuracy in the application.
+
+Application Home Page:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/Screenshot_2017-03-01-23-49-39.jpg)
+
+Random Forest & Decision Tree Accuracy:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/Screenshot_2017-03-01-23-49-59.jpg)
+
+2) Used the mainframes from tutorial 3 Video Annotation in Android Application
+
+Application:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/img_1.png)
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/img_2.png)
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Documentation/AndroidProgramming/img_3.png)
