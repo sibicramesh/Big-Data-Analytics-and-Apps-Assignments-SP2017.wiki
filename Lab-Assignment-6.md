@@ -36,7 +36,7 @@ Write an Android application  1)Image classification (fuzzy) and object detectio
 
 ## Answer:
 
-1) Created a simple application to display the accuracy from both Random Forest and Decision Tree. Used SimpleHttpServer to host a local server and show the accuracy in the application.
+1) Created a simple application to display the accuracy from both Random Forest and Decision Tree. Used SimpleHttpServer to host a local server and showed the accuracy in the application.
 
 **Application Home Page:**
 
