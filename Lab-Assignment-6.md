@@ -8,7 +8,7 @@ Write a spark program for the following Machine Learning Task. Create   your   o
 
 Input Data: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_6/Source/SparkProgramming/FeatureExtraction/data/Video1.mkv
 
-The dataset is a video about wild animals. Used **SIFT** to get detailed accuracy of the objects in the video. Used **fuzzy** classification to classify the images. The red line indicates that the given image is present in the video.
+The dataset is a video about wild animals. Used **SIFT** to get detailed accuracy of the objects in the video. Used **fuzzy** classification to classify the images. The red line around the objects indicates that the given image is being recognized in the video.
 
 **Object Detection:**
 
