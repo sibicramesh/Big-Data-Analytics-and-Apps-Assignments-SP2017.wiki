@@ -23,7 +23,7 @@ y-value: nitric oxides concentration (parts per 10 million)
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_7/Documentation/output.png)
 
 
-b) Plotting in matplotlib in python
+b) Plotting using matplotlib in python
 
 ### Training Data Plotting
 
