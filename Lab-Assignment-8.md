@@ -69,7 +69,7 @@ Develop a Cardboard App that is relevant to your own project360 Video Viewer wit
 ## Answer:
 Input Dataset: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/tree/master/Assignment_8/Source/VR_Programming/VideoApplication/app/src/main/assets
 
-The dataset is a video which is a 360 video encoded in MP4 format
+The dataset is a video which is a 360 video encoded in MP4 format. It is chosen based on our project to create climate change awareness and its short term and long term impacts towards the environment.
 
 ### Application:
 
