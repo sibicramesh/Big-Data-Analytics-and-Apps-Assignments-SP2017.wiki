@@ -64,4 +64,26 @@ Using **TensorBoard** to visualize the data as histograms and graphs.
 
 ## Question:
 
+Develop a Cardboard App that is relevant to your own project360 Video Viewer with an additional feature such as  a.Spatial audio:  i.https://developers.google.com/vr/android/spatial-audioii.https://developers.google.com/vr/ios/ndk/reference/group/audiob.Head tracking. i.https://developers.google.com/vr/ios/ndk/reference/group/headtracking c.User input event handling. i.https://developers.google.com/vr/android/samples/treasure-hunt#handling_inputs d.Game:  i.https://developers.google.com/vr/android/samples/treasure-hunt
+
 ## Answer:
+Input Dataset: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/tree/master/Assignment_8/Source/VR_Programming/VideoApplication/app/src/main/assets
+
+The dataset is a video which is a 360 video encoded in MP4 format
+
+### Application:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_8/Documentation/VRApplication/Screenshot_2017-03-15-23-14-33.jpg)
+
+Addition feature has been implemented in treasure hunt game.
+
+* Spatial Audio
+* Head Tracking
+* Event Handling
+
+### Treasure hunt
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_8/Documentation/VRApplication/Screenshot_20170315-225646.png)
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_8/Documentation/VRApplication/Screenshot_20170315-225828.png)
+
