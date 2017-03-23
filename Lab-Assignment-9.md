@@ -6,6 +6,12 @@ Write a TensorFlow program for the following Task. a.Implement a CNN model for i
 
 ## Answer:
 
+Dataset is chosen based on our project "Climate Awareness".
+
+### Accuracy and Time:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/MNIST-CNN/1.png)
+
 ## Question:
 
 Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following featuresa.Google Conversation APIb.Question answering for imagesc.Connect it to Clarifai API or Spark API
