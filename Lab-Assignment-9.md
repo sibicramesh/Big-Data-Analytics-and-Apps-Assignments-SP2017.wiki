@@ -11,3 +11,35 @@ Write a TensorFlow program for the following Task. a.Implement a CNN model for i
 Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following featuresa.Google Conversation APIb.Question answering for imagesc.Connect it to Clarifai API or Spark API
 
 ## Answer:
+
+Created an application based on our project "Climate Awareness"
+
+### Intents:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/intents.png)
+
+### Entities:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/entities.png)
+
+### Fulfillment:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/fullfillment.png)
+
+### Server (Local):
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/localhost.png)
+
+### Application (UI):
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/acid_rain.png)
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/warming_oceans.png)
+
+### Clarifai API:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/clarfai.png)
+
+### Refresh Webpage:
+
+![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_9/Documentation/Conversation-Client/clear_screen.png)
