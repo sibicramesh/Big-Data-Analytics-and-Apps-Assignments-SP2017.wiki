@@ -12,7 +12,7 @@ Develop a Web-based Application for Visual Question Answering that is relevant t
 
 ## Answer:
 
-Created an application based on our project "Climate Awareness"
+Created an application based on our project "Climate Awareness" using **Google Conversation API**. Also included **Clarifai API** to annotate the images.
 
 ### Intents:
 
