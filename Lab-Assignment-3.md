@@ -63,7 +63,7 @@ Video: https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP
 
 **Note:** Please click View Raw to play the video in the browser
 
-**Step-1:** Key Frame Detection Using Open IMG
+**Step-1:** Key Frame Detection Using OpenIMAJ
 
 Sample Code
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_3/Documentation/Sample_KeyFrame.png)
