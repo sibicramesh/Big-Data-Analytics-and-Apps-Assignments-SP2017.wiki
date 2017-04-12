@@ -15,7 +15,7 @@ Dataset: Model is created to support a plethora of dataset. Collected dataset fr
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/ShowAndTell/beam_size.png)
 
-Captions generated from the input data
+Captions generated from the input data.
 
 ### Captions:
 
