@@ -9,9 +9,13 @@ b. Generate 4 captions for each image. (Beam Search k=4)
 
 ## Answer:
 
-Dataset: 
+Dataset: Model is created to support a plethora of dataset. Collected dataset from different sources.
+
+### Beam Size (k=4):
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/ShowAndTell/beam_size.png)
+
+### Captions:
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/ShowAndTell/beam.png)
 
@@ -22,13 +26,25 @@ b. Develop Q & A that is related to your project.
 
 ## Answer:
 
+Deployed TensorFlow in Heroku, but heroku limits the number of instance calls for the free version.
+
+### Heroku (create):
+
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/heroku.png)
+
+### Heroku (deployed):
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/heroku_deployed.png)
 
+### Intents (GoogleConversation):
+
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/intents.png)
 
+### Entities:
+
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/entities.png)
+
+### Web Application:
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/acid_rain.png)
 
