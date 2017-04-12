@@ -28,7 +28,7 @@ b. Develop Q & A that is related to your project.
 
 ## Answer:
 
-Deployed TensorFlow in Heroku, but heroku limits the number of instance calls for the free version.
+Deployed TensorFlow code in Heroku, but heroku limits the number of instance calls for the free version.
 
 ### Heroku (create):
 
@@ -38,6 +38,8 @@ Deployed TensorFlow in Heroku, but heroku limits the number of instance calls fo
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/heroku_deployed.png)
 
+Created question and answer for the dataset related to our project using google conversation (api.ai).
+
 ### Intents (GoogleConversation):
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/intents.png)
@@ -45,6 +47,8 @@ Deployed TensorFlow in Heroku, but heroku limits the number of instance calls fo
 ### Entities:
 
 ![](https://github.com/sibicramesh/Big-Data-Analytics-and-Apps-Assignments-SP2017/blob/master/Assignment_11/Documentation/TensorFlowWeb/entities.png)
+
+Running the web application on local server.
 
 ### Web Application:
 
